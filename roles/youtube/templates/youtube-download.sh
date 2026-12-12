@@ -8,7 +8,7 @@ CHANNELS_LIST="${HOME}/.config/youtube-channels.txt"
 yt-dlp -f "$FORMAT" \
     -o "$FILENAME" \
     --download-archive "$HISTORY_FILE" \
-    --playlist-end 5 \
+    --playlist-end 3 \
     --batch-file "$CHANNELS_LIST" \
     --match-filter "!is_live & !live" \
     --no-overwrites \
